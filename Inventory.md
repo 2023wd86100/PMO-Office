@@ -2,6 +2,7 @@
 
 | Item | Quantity |
 |------|----------|
-| Laptop | 5 |
+| Laptop | 8 |
 | Monitor | 10 |
-| Keyboard | 10 |
+| Keyboard | 15 |
+| Mouse | 15 |

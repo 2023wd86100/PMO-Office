@@ -1,0 +1,9 @@
+Project Management Plan
+
+Project Name: Office Development
+
+Phase 1: Requirement Analysis
+Phase 2: Resource Allocation
+Phase 3: Implementation
+Phase 4: Testing
+Phase 5: Project Completion
